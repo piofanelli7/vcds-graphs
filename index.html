@@ -4,9 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>VCDS Log Viewer</title>
-<script src="https://jsdelivr.net"></script>
-<script src="https://jsdelivr.net"></script>
-<script src="https://jsdelivr.net"></script>
+<script>
+['npm/chart.js','npm/hammerjs@2.0.8','npm/chartjs-plugin-zoom@2.0.1'].forEach(function(p){
+  document.write('<scr'+'ipt src="https://cdn.jsdelivr.'+'net/'+p+'"></scr'+'ipt>');
+});
+</script>
 <style>
 :root { --bg: #0f172a; --card: #1e293b; --text: #f1f5f9; --muted: #94a3b8; --accent: #3b82f6; --border: #334155; }
 * { box-sizing: border-box; font-family: system-ui, sans-serif; }
@@ -231,3 +233,4 @@ function renderChart() {
 </script>
 </body>
 </html>
+
